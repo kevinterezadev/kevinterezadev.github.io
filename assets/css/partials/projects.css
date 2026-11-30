@@ -205,7 +205,7 @@
     align-items: center;
   }
 
-  .projects__item:nth-of-type(2) {
+  .projects__item:nth-of-type(even) {
     flex-direction: row-reverse;
   }
 
