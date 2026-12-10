@@ -1,6 +1,6 @@
 # 💼 Portfólio - Kevin Tereza
 
-Meu portfólio pessoal desenvolvido do zero com **HTML**, **CSS** e **JavaScript**, apresentando meus principais projetos e informações sobre mim. O objetivo é demonstrar minhas habilidades em desenvolvimento **Web**, com foco em **interfaces modernas, responsivas e acessíveis**.
+Meu portfólio pessoal desenvolvido com **HTML**, **CSS** e **JavaScript**, apresentando meus principais projetos e informações sobre mim. O objetivo é demonstrar minhas habilidades em desenvolvimento **Web**, com foco em **interfaces modernas, responsivas e acessíveis**.
 
 ## 🚀 Tecnologias Utilizadas
 
